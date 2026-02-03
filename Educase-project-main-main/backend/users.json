@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1770136080208",
+    "fullName": "Marray Doe",
+    "phone": "1123322322",
+    "email": "MarrayDoe@gmail.com",
+    "password": "Marray Doe",
+    "company": "Marray Doe",
+    "agency": "yes"
+  },
+  {
+    "id": "1770136137829",
+    "fullName": "Marray Doe",
+    "phone": "2323333332",
+    "email": "demo@clueso.io",
+    "password": "password123",
+    "company": "Marray Doe",
+    "agency": "no"
+  }
+]
